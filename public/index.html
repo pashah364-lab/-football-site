@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <title>فوت بال | FOOTBALL</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="ball">⚽</span><span>فوت بال<small>FOOTBALL</small></span></a>
+    <div class="top-note"><span class="live-dot"></span> مرکز نتایج و مسابقات فوتبال</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">FOOTBALL • MATCH CENTER</p>
+        <h1>فوتبال، <em>لحظه‌به‌لحظه</em></h1>
+        <p class="sub">برنامه مسابقات و نتایج لیگ‌های مهم فوتبال جهان</p>
+      </div>
+      <div class="hero-ball">⚽</div>
+    </section>
+
+    <section class="date-panel">
+      <div class="date-heading">
+        <div><span class="eyebrow">MATCH SCHEDULE</span><h2>برنامه بازی‌ها</h2></div>
+        <span id="todayLabel" class="today-label"></span>
+      </div>
+      <nav class="date-tabs" aria-label="انتخاب روز">
+        <button data-offset="-2">پریروز</button>
+        <button data-offset="-1">دیروز</button>
+        <button data-offset="0" class="active">امروز</button>
+        <button data-offset="1">فردا</button>
+        <button data-offset="2">پس‌فردا</button>
+      </nav>
+      <div class="toolbar">
+        <label class="filter-label">رقابت
+          <select id="competition">
+            <option value="all">همه رقابت‌های در دسترس</option>
+            <option value="PL">لیگ برتر انگلیس</option>
+            <option value="PD">لالیگا</option>
+            <option value="SA">سری آ ایتالیا</option>
+            <option value="BL1">بوندسلیگا</option>
+            <option value="FL1">لیگ یک فرانسه</option>
+            <option value="CL">لیگ قهرمانان اروپا</option>
+            <option value="EL">لیگ اروپا</option>
+            <option value="BSA">سری آ برزیل</option>
+          </select>
+        </label>
+        <button id="refresh" class="refresh">↻ به‌روزرسانی</button>
+      </div>
+      <div id="status" class="status">در حال دریافت مسابقات…</div>
+      <div id="matches" class="matches"></div>
+      <p class="footnote">ساعت مسابقات براساس منطقه زمانی دستگاه شما نمایش داده می‌شود. پوشش لیگ‌ها به دسترسی سرویس داده وابسته است.</p>
+    </section>
+
+    <section class="leagues">
+      <div class="section-title"><span class="eyebrow">COVERAGE</span><h2>رقابت‌های منتخب</h2></div>
+      <div class="league-grid">
+        <div>🏴 لیگ برتر انگلیس</div><div>🇪🇸 لالیگا</div><div>🇮🇹 سری آ</div>
+        <div>🇩🇪 بوندسلیگا</div><div>🇫🇷 لیگ یک فرانسه</div><div>⭐ لیگ قهرمانان اروپا</div>
+        <div>🏆 لیگ اروپا</div><div>🌏 رقابت‌های آسیایی</div><div>🇮🇷 لیگ برتر ایران</div>
+      </div>
+      <p class="footnote">لیگ‌های آسیایی و ایران در این نسخه هنوز به منبع داده جداگانه نیاز دارند و تا زمان اتصال آن، نتیجه‌ای برایشان ساخته یا حدس زده نمی‌شود.</p>
+    </section>
+  </main>
+
+  <footer>فوت بال <span>FOOTBALL</span> · اطلاعات مسابقات با اتصال به سرویس داده فوتبال</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
